@@ -1,0 +1,35 @@
+# Local assistant config & planning notes — never publish
+.claude/
+CLAUDE.md
+PLAN.md
+
+# Secrets & local env — NEVER commit
+.env
+.venv/
+
+# Assignment spec + course materials — keep LOCAL, do not publish (nFactorial reference)
+task.md
+Fine tuning_code example.md
+
+# Deliverables are TRACKED (NOT ignored) — listed here only to document intent:
+#   sxodim_data.json          -> PUBLIC  (parsed events; committed, optional HF dataset push)
+#   agent_examples.md         -> PUBLIC  (5+ dialogues, both models side by side)
+#   sxodim_orpo_dataset.json  -> PUBLIC  (friendly-vs-dry preference pairs)
+#   sxodim_agent.ipynb        -> committed deliverable (saved with outputs)
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Scraper cache + raw dump (regenerated on run)
+raw/
+sxodim_raw.md
+.playwright-mcp/
+
+# Training / model outputs (regenerated on Colab)
+orpo_output/
+sxodim_friendly_lora/
+outputs/
+loss_curve.png
+model_comparison.csv

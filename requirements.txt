@@ -1,0 +1,35 @@
+# Dependencies for sxodim_agent.py (Google Colab, GPU T4).
+# Mirrors the install cell of the notebook. The pinned versions below are a
+# tested-compatible combination for the Unsloth + TRL (ORPO) stack.
+#
+# NOTE: Unsloth and unsloth_zoo are installed from GitHub (not PyPI), and TRL is
+# installed with --no-deps to keep these pins intact. requirements.txt cannot
+# express per-package --no-deps, so install with the commands at the bottom, or
+# just run the notebook's install cell.
+
+# --- Scraping / data-prep / datasets / plotting ---
+openai
+datasets
+huggingface_hub
+accelerate
+pandas
+tqdm
+matplotlib
+python-dotenv
+requests
+
+# --- Training stack (pinned) ---
+torch>=2.8.0
+triton>=3.4.0
+torchvision
+bitsandbytes==0.48.0
+transformers==4.56.2
+trl==0.22.2
+
+# --- Install Unsloth from GitHub + TRL without deps (run separately) ---
+# pip install "unsloth_zoo[base] @ git+https://github.com/unslothai/unsloth-zoo" \
+#             "unsloth[base] @ git+https://github.com/unslothai/unsloth"
+# pip install --no-deps trl==0.22.2
+#
+# The scraper (fetch_markdown via Jina Reader) only needs `requests` — no key,
+# no GPU — and can be smoke-tested locally.
