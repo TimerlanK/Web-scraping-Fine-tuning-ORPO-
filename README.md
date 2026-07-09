@@ -43,24 +43,18 @@ JSON, a chat agent, and (bonus) fine-tuning the answer style with ORPO.
 
 | File | Description |
 | --- | --- |
-| `sxodim_agent.py` | Main script in percent format (`# %%`). |
-| `sxodim_agent.ipynb` | Notebook generated from the script, with all outputs. |
+| `sxodim_agent.ipynb` | The full pipeline notebook, saved with all cell outputs (scraping sample, structured JSON, agent answers, ORPO training + head-to-head comparison). |
 | `sxodim_data.json` | Structured events and places after scraping. |
 | `agent_examples.md` | 5+ dialogues: gpt-5-mini, base Llama, and ORPO Llama answers stacked per question (base vs ORPO shows the fine-tuning effect), with the judge's verdict. |
 | `requirements.txt` | Dependencies. |
 
 ## Run (Google Colab, GPU T4)
 
-1. Upload `sxodim_agent.py` to the Colab session.
+1. Open `sxodim_agent.ipynb` in Google Colab (**File → Upload notebook**).
 2. Set the secrets via Colab Secrets or a local `.env`:
    `OPENAI_API_KEY`, `HF_TOKEN` (optionally `HF_USERNAME` for pushing to the Hub).
-3. Convert the script to a notebook:
-   ```bash
-   pip install jupytext
-   jupytext --to notebook sxodim_agent.py
-   ```
-4. Open `sxodim_agent.ipynb` → **Runtime → Run all**.
-5. Save the notebook together with the cell outputs.
+3. Choose a GPU runtime (T4) → **Runtime → Run all**.
+4. Save the notebook together with the cell outputs.
 
 ## What the notebook shows
 

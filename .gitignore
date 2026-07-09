@@ -11,6 +11,9 @@ PLAN.md
 task.md
 Fine tuning_code example.md
 
+# Source script — kept LOCAL only; the PUBLISHED deliverable is the notebook (sxodim_agent.ipynb)
+sxodim_agent.py
+
 # Deliverables are TRACKED (NOT ignored) — listed here only to document intent:
 #   sxodim_data.json          -> PUBLIC  (parsed events; committed, optional HF dataset push)
 #   agent_examples.md         -> PUBLIC  (5+ dialogues, both models side by side)
